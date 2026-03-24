@@ -1,6 +1,6 @@
 {
-  "name": "my-ui-components",
-  "version": "1.0.2",
+  "name": "rai-ui-components",
+  "version": "1.0.0",
   "type": "module",
   "description": "My React + Tailwind component library",
   "main": "./dist/index.js",
